@@ -1,10 +1,12 @@
-# MERN Product Store 🛒
+<div align="center">
+  <h1>MERN Product Store 🛒</h1>
+  <p>A modern application built to manage products through a clean and responsive interface.
+</p>
+</div>
 
-A modern **full-stack MERN application** built to manage products through a clean and responsive interface.
+<img width="1276" alt="image" src="https://github.com/user-attachments/assets/345a436c-86b3-42d2-a562-cb0c6ecd4fe5" />
 
-The application provides a complete **CRUD workflow** for products, allowing users to create, browse, update, and delete items in real time. It integrates **MongoDB**, **Express**, **React**, **Node.js**, **Zustand**, and **Chakra UI** to deliver a modern developer and user experience.
-
-<img width="1281" height="644" alt="image" src="https://github.com/user-attachments/assets/345a436c-86b3-42d2-a562-cb0c6ecd4fe5" />
+<img width="1276" alt="image" src="https://github.com/user-attachments/assets/b7df250c-0078-4de7-87dc-a95eb8169928" />
 
 
 ## Tech Stack ⚙️
